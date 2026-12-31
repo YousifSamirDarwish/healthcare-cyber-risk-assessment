@@ -1,0 +1,10 @@
+# Keep artefact bytes unchanged so SHA256SUMS stays valid on every platform
+*            -text
+README.md    text eol=lf
+SHA256SUMS   text eol=lf
+
+*.xlsx       binary
+*.pptx       binary
+*.pdf        binary
+*.png        binary
+*.jpg        binary

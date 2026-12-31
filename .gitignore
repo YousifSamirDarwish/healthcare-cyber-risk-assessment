@@ -1,0 +1,36 @@
+# Original coursework: contains names, student IDs and university material. Never commit.
+/originals/
+/private/
+*_Final_Submission*.zip
+*_Artefact_Package*.zip
+*_Phase2*
+*_Demo.pptx
+contribution_ledger*
+submission_sha256.csv
+hash_log.csv
+
+# Test copies of the risk register
+*_TESTCOPY*
+*_COPY.xlsx
+
+# Office and draw.io temporary files
+~$*
+*.tmp
+*.bak
+.~lock.*#
+*.drawio.bkp
+*.drawio.dtmp
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
