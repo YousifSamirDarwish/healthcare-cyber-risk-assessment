@@ -1,0 +1,8 @@
+"Test date","2026-12-21","Engine","Workbook recalculation engine; not Microsoft Excel UI"
+"Case","Risk","Changed cell","Test input","Completeness","Impact","Score","Level","Rank","Risk count","Live matrix total","Result"
+"Owner missing only","R-03","D4","","INCOMPLETE","","","","","15","15","Pass"
+"Threat above 5","R-03","J4","6","INCOMPLETE","","","","","15","15","Pass"
+"Vulnerability zero","R-03","L4","0","INCOMPLETE","","","","","15","15","Pass"
+"CIA missing","R-03","N4","","INCOMPLETE","","","","","15","15","Pass"
+"Fractional threat","R-03","J4","2.5","INCOMPLETE","","","","","15","15","Pass"
+"New valid risk","R-DEMO","row 18","5,5,5,5,5","COMPLETE","5","125","High","1","17","17","Pass"
